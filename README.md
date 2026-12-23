@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/intro.svg" width="100%" alt="Animated introduction: Glad our paths crossed. Hi, I'm Abhishek Kulkarni." />
+<img src="assets/intro.gif" width="100%" alt="Animated introduction: Glad our paths crossed. Hi, I'm Abhishek Kulkarni. Making sense of chaos, one idea at a time. Exploring what could be. Curiosity never clocks out." />
 
 </div>
 
@@ -20,7 +20,7 @@ Beyond the screen, I'm equally curious about the world around me. Football, trav
 
 <div align="center">
 
-<p><em>I believe there's always something new worth exploring, something worth building, and something more to learn.</em></p>
+*I believe there's always something new worth exploring, something worth building, and something more to learn.*
 
 </div>
 
