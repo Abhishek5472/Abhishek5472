@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180" role="img" aria-label="Animated introduction for Abhishek Kulkarni">
+  <defs>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff6b9a"/>
+      <stop offset="52%" stop-color="#b46cff"/>
+      <stop offset="100%" stop-color="#7c9cff"/>
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1000" height="180" rx="18" fill="#0d1117"/>
+  <path d="M170 139 H830" stroke="#30363d" stroke-width="1"/>
+  <path d="M390 139 H610" stroke="url(#accent)" stroke-width="2.5" stroke-linecap="round" filter="url(#softGlow)"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle" fill="#f0f6fc">
+    <text x="500" y="91" font-size="39" font-weight="500" opacity="0">
+      Glad our paths crossed. I'm <tspan fill="url(#accent)" font-weight="700">Abhishek</tspan>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite"
+        values="0;1;1;0;0" keyTimes="0;0.035;0.255;0.295;1"/>
+    </text>
+
+    <text x="500" y="91" font-size="43" font-weight="600" opacity="0">
+      Making sense of chaos
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite"
+        values="0;0;1;1;0;0" keyTimes="0;0.285;0.315;0.405;0.435;1"/>
+    </text>
+
+    <text x="500" y="91" font-size="43" font-weight="600" fill="url(#accent)" opacity="0">
+      one idea at a time.
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite"
+        values="0;0;1;1;0;0" keyTimes="0;0.405;0.435;0.525;0.555;1"/>
+    </text>
+
+    <text x="500" y="91" font-size="43" font-weight="600" opacity="0">
+      Had to start from somewhere.
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite"
+        values="0;0;1;1;0;0" keyTimes="0;0.545;0.575;0.865;0.895;1"/>
+    </text>
+  </g>
+</svg>
