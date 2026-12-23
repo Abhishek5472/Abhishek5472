@@ -1,26 +1,10 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:5429A8,100:00C6FF&height=220&section=header&text=Abhishek%20Kulkarni&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Curious%20Mind.%20Creative%20Thinking.%20Constant%20Building.&descAlignY=60&descSize=15"/>
+<img src="assets/intro.svg" width="100%" alt="Glad our paths crossed. I'm Abhishek — animated introduction" />
 
 <br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=00C6FF&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+Intelligent+Systems;Experimenting+with+Ideas;Turning+Ideas+Into+Reality" />
-
-<br/>
-
-<a href="https://linkedin.com/in/abhishek-kulkarni-888550329">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Abhishek5472">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
 
 </div>
-
-<br/>
-
----
 
 ## ✦ Beyond the repositories
 
@@ -40,30 +24,37 @@ I believe there's always something new worth exploring, something worth building
 
 <div align="center">
 
-### Languages
+**Languages**  
+<img src="https://skillicons.dev/icons?i=python,java,c,js,ts&theme=dark" height="42" />
 
-<img src="https://skillicons.dev/icons?i=python,java,c,javascript,typescript" />
+**AI / ML & Development**  
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,react,nodejs,express,spring&theme=dark" height="42" />
 
-### AI / Machine Learning
-
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn" />
-
-### Development
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,spring,html,css" />
-
-### Databases & Tools
-
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,firebase,git,github,vscode" />
+**Databases & Tools**  
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,firebase,git,github,vscode&theme=dark" height="42" />
 
 </div>
-
-<br/>
 
 ---
 
 <div align="center">
 
-### Always learning. Always building.
+### ✦ Let's connect & exchange ideas
+
+<a href="https://www.linkedin.com/in/abhishek-kulkarni-888550329/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+&nbsp;
+<a href="https://github.com/Abhishek5472">
+  <img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+&nbsp;
+<a href="https://www.instagram.com/abhishek_kulkarni24/">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+&nbsp;
+<a href="mailto:kulkarniabhishek24j@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
 </div>
