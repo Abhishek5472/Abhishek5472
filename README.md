@@ -1,14 +1,16 @@
 <div align="center">
 
-<img src="assets/intro.svg" width="100%" alt="Glad our paths crossed. I'm Abhishek — animated introduction" />
-
-<br/>
+<img src="assets/intro.svg" width="100%" alt="Animated introduction: Glad our paths crossed. Hi, I'm Abhishek Kulkarni." />
 
 </div>
 
+---
+
 ## ✦ Beyond the repositories
 
-I'm someone who enjoys turning ideas into things that actually work. From experimenting with AI and building intelligent systems to exploring different areas of software development, I find the process of creating something from scratch genuinely exciting.
+> **I'm someone who enjoys turning ideas into things that actually work.**
+
+From experimenting with AI and building intelligent systems to exploring different areas of software development, I find the process of creating something from scratch genuinely exciting.
 
 Currently pursuing Computer Science with a specialization in Artificial Intelligence & Machine Learning at VIT Pune, I'm particularly interested in the intersection of AI, software engineering, and real-world problem solving.
 
@@ -16,7 +18,11 @@ Over time, I've explored everything from machine learning models and multi-agent
 
 Beyond the screen, I'm equally curious about the world around me. Football, travelling, writing, exploring new places, and good conversations are some of the things that keep me inspired.
 
-I believe there's always something new worth exploring, something worth building, and something more to learn.
+<div align="center">
+
+*I believe there's always something new worth exploring, something worth building, and something more to learn.*
+
+</div>
 
 ---
 
@@ -25,13 +31,13 @@ I believe there's always something new worth exploring, something worth building
 <div align="center">
 
 **Languages**  
-<img src="https://skillicons.dev/icons?i=python,java,c,js,ts&theme=dark" height="42" />
+<img src="https://skillicons.dev/icons?i=python,java,c,js,ts&theme=dark" height="38" />
 
 **AI / ML & Development**  
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,react,nodejs,express,spring&theme=dark" height="42" />
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,react,nodejs,express,spring&theme=dark" height="38" />
 
 **Databases & Tools**  
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,firebase,git,github,vscode&theme=dark" height="42" />
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,firebase,git,github,vscode&theme=dark" height="38" />
 
 </div>
 
