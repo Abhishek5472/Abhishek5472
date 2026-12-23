@@ -7,31 +7,33 @@
     </linearGradient>
   </defs>
   <rect width="1000" height="190" rx="14" fill="#0d1117"/>
+
   <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle" fill="#f0f6fc">
-    <text x="500" y="88" font-size="31" font-weight="500" opacity="0">
+    <text x="500" y="83" font-size="31" font-weight="500" opacity="0">
       Glad our paths crossed. Hi, I'm <tspan fill="url(#accent)" font-weight="700">Abhishek Kulkarni.</tspan>
       <animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.035;0.255;0.295;1"/>
     </text>
-    <text x="500" y="88" font-size="43" font-weight="600" opacity="0">
+    <text x="500" y="83" font-size="43" font-weight="600" opacity="0">
       Making sense of chaos
       <animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.285;0.315;0.405;0.435;1"/>
     </text>
-    <text x="500" y="88" font-size="43" font-weight="600" fill="url(#accent)" opacity="0">
+    <text x="500" y="83" font-size="43" font-weight="600" fill="url(#accent)" opacity="0">
       one idea at a time.
       <animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.405;0.435;0.525;0.555;1"/>
     </text>
-    <text x="500" y="88" font-size="32" font-weight="600" opacity="0">
+    <text x="500" y="83" font-size="32" font-weight="600" opacity="0">
       Exploring what could be. <tspan fill="url(#accent)">Curiosity never clocks out.</tspan>
       <animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.545;0.575;0.865;0.895;1"/>
     </text>
   </g>
-  <!-- A moving gradient underline, timed to the four text moments -->
-  <line x1="330" y1="121" x2="670" y2="121" stroke="#30363d" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="330" y1="121" x2="670" y2="121" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"
-        stroke-dasharray="340" stroke-dashoffset="340" opacity="0">
-    <animate attributeName="stroke-dashoffset" dur="14s" repeatCount="indefinite"
-      values="340;0;0;340;340" keyTimes="0;0.035;0.255;0.295;1"/>
-    <animate attributeName="opacity" dur="14s" repeatCount="indefinite"
-      values="0;1;1;0;0" keyTimes="0;0.035;0.255;0.295;1"/>
-  </line>
+
+  <!-- Fine track plus a moving pink-purple accent that travels beneath each message -->
+  <line x1="300" y1="119" x2="700" y2="119" stroke="#30363d" stroke-width="1.4" stroke-linecap="round"/>
+  <rect x="300" y="117.5" width="112" height="3" rx="1.5" fill="url(#accent)">
+    <animate attributeName="x" dur="3.5s" repeatCount="indefinite" values="300;588;300" keyTimes="0;0.5;1"/>
+  </rect>
+  <rect x="300" y="117.5" width="112" height="3" rx="1.5" fill="url(#accent)" opacity="0.65">
+    <animate attributeName="x" dur="3.5s" repeatCount="indefinite" values="300;588;300" keyTimes="0;0.5;1"/>
+    <animate attributeName="opacity" dur="3.5s" repeatCount="indefinite" values="0.25;0.9;0.25"/>
+  </rect>
 </svg>
