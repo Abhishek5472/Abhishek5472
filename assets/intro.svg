@@ -1,47 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180" role="img" aria-label="Glad our paths crossed. Hi, I'm Abhishek Kulkarni. Making sense of chaos, one idea at a time. Exploring what could be. Curiosity never clocks out.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-label="Glad our paths crossed. Hi, I'm Abhishek Kulkarni. Making sense of chaos, one idea at a time. Exploring what could be. Curiosity never clocks out.">
   <defs>
     <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ff6b9a"/>
       <stop offset="52%" stop-color="#b46cff"/>
       <stop offset="100%" stop-color="#7c9cff"/>
     </linearGradient>
-    <filter id="softGlow" x="-20%" y="-50%" width="140%" height="200%">
-      <feGaussianBlur stdDeviation="5" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
   </defs>
-
-  <rect width="1000" height="180" rx="18" fill="#0d1117"/>
-  <path d="M170 139 H830" stroke="#30363d" stroke-width="1"/>
-  <path d="M390 139 H610" stroke="url(#accent)" stroke-width="2.5" stroke-linecap="round" filter="url(#softGlow)"/>
-
+  <rect width="1000" height="190" rx="14" fill="#0d1117"/>
   <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle" fill="#f0f6fc">
-    <!-- Welcome and introduction: shown together -->
-    <text x="500" y="91" font-size="31" font-weight="500" opacity="0">
+    <text x="500" y="88" font-size="31" font-weight="500" opacity="0">
       Glad our paths crossed. Hi, I'm <tspan fill="url(#accent)" font-weight="700">Abhishek Kulkarni.</tspan>
-      <animate attributeName="opacity" dur="14s" repeatCount="indefinite"
-        values="0;1;1;0;0" keyTimes="0;0.035;0.255;0.295;1"/>
+      <animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.035;0.255;0.295;1"/>
     </text>
-
-    <!-- First half of the thought -->
-    <text x="500" y="91" font-size="43" font-weight="600" opacity="0">
+    <text x="500" y="88" font-size="43" font-weight="600" opacity="0">
       Making sense of chaos
-      <animate attributeName="opacity" dur="14s" repeatCount="indefinite"
-        values="0;0;1;1;0;0" keyTimes="0;0.285;0.315;0.405;0.435;1"/>
+      <animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.285;0.315;0.405;0.435;1"/>
     </text>
-
-    <!-- Second half follows quickly -->
-    <text x="500" y="91" font-size="43" font-weight="600" fill="url(#accent)" opacity="0">
+    <text x="500" y="88" font-size="43" font-weight="600" fill="url(#accent)" opacity="0">
       one idea at a time.
-      <animate attributeName="opacity" dur="14s" repeatCount="indefinite"
-        values="0;0;1;1;0;0" keyTimes="0;0.405;0.435;0.525;0.555;1"/>
+      <animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.405;0.435;0.525;0.555;1"/>
     </text>
-
-    <!-- Closing thought: both phrases together -->
-    <text x="500" y="91" font-size="32" font-weight="600" opacity="0">
+    <text x="500" y="88" font-size="32" font-weight="600" opacity="0">
       Exploring what could be. <tspan fill="url(#accent)">Curiosity never clocks out.</tspan>
-      <animate attributeName="opacity" dur="14s" repeatCount="indefinite"
-        values="0;0;1;1;0;0" keyTimes="0;0.545;0.575;0.865;0.895;1"/>
+      <animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.545;0.575;0.865;0.895;1"/>
     </text>
   </g>
+  <!-- A moving gradient underline, timed to the four text moments -->
+  <line x1="330" y1="121" x2="670" y2="121" stroke="#30363d" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="330" y1="121" x2="670" y2="121" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"
+        stroke-dasharray="340" stroke-dashoffset="340" opacity="0">
+    <animate attributeName="stroke-dashoffset" dur="14s" repeatCount="indefinite"
+      values="340;0;0;340;340" keyTimes="0;0.035;0.255;0.295;1"/>
+    <animate attributeName="opacity" dur="14s" repeatCount="indefinite"
+      values="0;1;1;0;0" keyTimes="0;0.035;0.255;0.295;1"/>
+  </line>
 </svg>
