@@ -20,7 +20,7 @@ Beyond the screen, I'm equally curious about the world around me. Football, trav
 
 <div align="center">
 
-*I believe there's always something new worth exploring, something worth building, and something more to learn.*
+<p><em>I believe there's always something new worth exploring, something worth building, and something more to learn.</em></p>
 
 </div>
 
@@ -31,13 +31,13 @@ Beyond the screen, I'm equally curious about the world around me. Football, trav
 <div align="center">
 
 **Languages**  
-<img src="https://skillicons.dev/icons?i=python,java,c,js,ts&theme=dark" height="38" />
+<img src="https://skillicons.dev/icons?i=python,java,c,js,ts&theme=dark" height="36" />
 
 **AI / ML & Development**  
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,react,nodejs,express,spring&theme=dark" height="38" />
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,react,nodejs,express,spring&theme=dark" height="36" />
 
 **Databases & Tools**  
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,firebase,git,github,vscode&theme=dark" height="38" />
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,firebase,git,github,vscode&theme=dark" height="36" />
 
 </div>
 
