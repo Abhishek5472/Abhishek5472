@@ -1,0 +1,263 @@
+{
+  "widgets": [
+    {
+      "widgetId": "codeweb-retro-grid",
+      "name": "Codeweb-retro-grid Widget",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 800,
+        "height": 260
+      },
+      "config": {
+        "selectedTechs": [
+          "js",
+          "html",
+          "css",
+          "py",
+          "java",
+          "c",
+          "cpp",
+          "docker",
+          "github",
+          "nextjs",
+          "mysql",
+          "tailwind",
+          "vite",
+          "nodejs",
+          "postgres",
+          "mongodb",
+          "cloudflare"
+        ],
+        "hideBorder": false,
+        "displayMode": "both",
+        "technologies": [
+          "js",
+          "html",
+          "css",
+          "py",
+          "java",
+          "c",
+          "cpp",
+          "docker",
+          "github",
+          "nextjs",
+          "mysql",
+          "tailwind",
+          "vite",
+          "nodejs",
+          "postgres",
+          "mongodb",
+          "cloudflare"
+        ],
+        "animationType": "none",
+        "animationPreviewKey": 9
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 1,
+      "instanceId": "widget_1798013934818_0"
+    },
+    {
+      "widgetId": "codeweb-showcase-cards",
+      "name": "Codeweb-showcase-cards Widget",
+      "position": {
+        "x": 0,
+        "y": 490
+      },
+      "size": {
+        "width": 800,
+        "height": 220
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 2,
+      "instanceId": "widget_1798013934818_1"
+    },
+    {
+      "instanceId": "widget_acd41fe6-7ce8-4afb-9414-a218a15584e0",
+      "widgetId": "bio",
+      "name": "Bio Widget",
+      "position": {
+        "x": 0,
+        "y": 268
+      },
+      "size": {
+        "width": 800,
+        "height": 206
+      },
+      "config": {
+        "customBio": "I'm someone who enjoys turning ideas into things that actually work.\n\nCurrently pursuing Computer Science (AI & ML) at VIT Pune, exploring the world of AI, software engineering and intelligent systems.\n\nI enjoy building things from scratch, experimenting with new technologies, solving problems and turning curiosity into meaningful projects.\n\nBeyond technology, you'll find me exploring new places, playing football, writing stories and finding inspiration in the little things around me.\n\nAlways curious. Always creating. Always exploring.",
+        "textAlign": "left",
+        "animationType": "fade-in",
+        "animationPreviewKey": 2
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 4
+    },
+    {
+      "instanceId": "widget_2288ac30-4fb8-4a11-8a70-90bd9c488b16",
+      "widgetId": "godprofile-trophies",
+      "name": "Godprofile-trophies Widget",
+      "position": {
+        "x": 0,
+        "y": 998
+      },
+      "size": {
+        "width": 800,
+        "height": 128
+      },
+      "config": {
+        "accentColor": "#b6a891"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 7
+    },
+    {
+      "instanceId": "widget_0a488037-5bbc-4f80-b04d-79593b08c503",
+      "widgetId": "streak-stats",
+      "name": "Streak-stats Widget",
+      "position": {
+        "x": 48,
+        "y": 726
+      },
+      "size": {
+        "width": 704,
+        "height": 264
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 6
+    },
+    {
+      "instanceId": "widget_94612132-e5bd-4b05-a3eb-2c212d3d86d4",
+      "widgetId": "readme-quotes",
+      "name": "Readme-quotes Widget",
+      "position": {
+        "x": 0,
+        "y": 1392
+      },
+      "size": {
+        "width": 320,
+        "height": 48
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 7
+    },
+    {
+      "instanceId": "widget_9f6eea30-cf5d-4918-9f1c-32bff069c08a",
+      "widgetId": "awesome-badge",
+      "name": "Awesome-badge Widget",
+      "position": {
+        "x": 336,
+        "y": 1392
+      },
+      "size": {
+        "width": 336,
+        "height": 48
+      },
+      "config": {
+        "badgeStyle": "for-the-badge",
+        "logo": "github"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 8
+    },
+    {
+      "instanceId": "widget_00ad1edc-7ff3-47cc-89f9-ad1440d3fba0",
+      "widgetId": "contribution-snake",
+      "name": "Contribution-snake Widget",
+      "position": {
+        "x": 0,
+        "y": 1134
+      },
+      "size": {
+        "width": 800,
+        "height": 250
+      },
+      "config": {
+        "animationType": "none",
+        "animationPreviewKey": 2
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 9
+    },
+    {
+      "instanceId": "widget_16c2ac6a-93f0-4b10-83d1-98c3a4f1105a",
+      "widgetId": "codeweb-social-badge",
+      "name": "Codeweb-social-badge Widget",
+      "position": {
+        "x": 0,
+        "y": 1616
+      },
+      "size": {
+        "width": 800,
+        "height": 44
+      },
+      "config": {
+        "platforms": [
+          "github",
+          "linkedin",
+          "instagram",
+          "gmail"
+        ]
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 10
+    },
+    {
+      "instanceId": "widget_11100aae-7832-4386-ad79-ab0184cd1f86",
+      "widgetId": "ascii-text",
+      "name": "Ascii-text Widget",
+      "position": {
+        "x": 24,
+        "y": 1552
+      },
+      "size": {
+        "width": 200,
+        "height": 64
+      },
+      "config": {
+        "customText": "Lets Connect",
+        "asciiFont": "block",
+        "charSpacing": 1,
+        "fontSize": 12,
+        "charset": "default",
+        "customCharset": "",
+        "asciiLines": [
+          "██       ████████ ████████  ▄█████        ▄████▄   ▄████▄  ██    ██ ██    ██ ████████  ▄████▄  ████████",
+          "██       ██          ██    ██            ██    ▀▀ ██    ██ ███   ██ ███   ██ ██       ██    ▀▀    ██   ",
+          "██       ██████      ██     ▀████▄       ██       ██    ██ ██▀█  ██ ██▀█  ██ ██████   ██          ██   ",
+          "██       ██          ██          ██      ██    ▄▄ ██    ██ ██ ▀█ ██ ██ ▀█ ██ ██       ██    ▄▄    ██   ",
+          "████████ ████████    ██    ██████▀        ▀████▀   ▀████▀  ██   ███ ██   ███ ████████  ▀████▀     ██   "
+        ]
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 10
+    }
+  ],
+  "globalStyles": {
+    "backgroundColor": "#0a0a14",
+    "textColor": "#d6e0f0",
+    "accentColor": "#6cc382",
+    "borderColor": "#1e1e38",
+    "fontFamily": "'JetBrains Mono', monospace",
+    "borderRadius": 0,
+    "padding": 24,
+    "themeMode": "dark",
+    "templateStyle": "codeweb"
+  },
+  "templateId": "codeweb"
+}
