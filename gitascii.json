@@ -53,7 +53,8 @@
         ],
         "animationType": "none",
         "animationPreviewKey": 9,
-        "staticMode": false
+        "staticMode": false,
+        "sourceType": "avatar"
       },
       "locked": false,
       "visible": true,
@@ -193,32 +194,6 @@
       "zIndex": 9
     },
     {
-      "instanceId": "widget_16c2ac6a-93f0-4b10-83d1-98c3a4f1105a",
-      "widgetId": "codeweb-social-badge",
-      "name": "Codeweb-social-badge Widget",
-      "position": {
-        "x": 0,
-        "y": 1616
-      },
-      "size": {
-        "width": 800,
-        "height": 44
-      },
-      "config": {
-        "platforms": [
-          "linkedin",
-          "instagram",
-          "gmail",
-          "github"
-        ],
-        "renderMode": "multi",
-        "label_linkedin": ""
-      },
-      "locked": false,
-      "visible": true,
-      "zIndex": 10
-    },
-    {
       "instanceId": "widget_11100aae-7832-4386-ad79-ab0184cd1f86",
       "widgetId": "ascii-text",
       "name": "Ascii-text Widget",
@@ -265,7 +240,7 @@
   "templateId": "codeweb",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798434935410_ar0wo",
-    "updatedAt": "2026-12-28T05:15:37.729Z"
+    "revision": "rev_1798436390953_1btsw",
+    "updatedAt": "2026-12-28T05:39:54.793Z"
   }
 }
