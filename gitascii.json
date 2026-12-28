@@ -1,4 +1,5 @@
 {
+  "username": "Abhishek5472",
   "widgets": [
     {
       "widgetId": "codeweb-retro-grid",
@@ -13,47 +14,46 @@
       },
       "config": {
         "selectedTechs": [
+          "TypeScript",
+          "Next.js",
+          "React",
+          "TailwindCSS",
+          "Node.js",
+          "PostgreSQL",
+          "Docker",
           "js",
           "html",
-          "css",
           "py",
-          "java",
+          "css",
           "c",
-          "cpp",
-          "docker",
-          "github",
-          "nextjs",
+          "java",
           "mysql",
-          "tailwind",
-          "vite",
-          "nodejs",
-          "postgres",
-          "mongodb",
-          "cloudflare"
+          "github",
+          "vscode"
         ],
         "hideBorder": false,
         "displayMode": "both",
         "technologies": [
+          "TypeScript",
+          "Next.js",
+          "React",
+          "TailwindCSS",
+          "Node.js",
+          "PostgreSQL",
+          "Docker",
           "js",
           "html",
-          "css",
           "py",
-          "java",
+          "css",
           "c",
-          "cpp",
-          "docker",
-          "github",
-          "nextjs",
+          "java",
           "mysql",
-          "tailwind",
-          "vite",
-          "nodejs",
-          "postgres",
-          "mongodb",
-          "cloudflare"
+          "github",
+          "vscode"
         ],
         "animationType": "none",
-        "animationPreviewKey": 9
+        "animationPreviewKey": 9,
+        "staticMode": false
       },
       "locked": false,
       "visible": true,
@@ -206,11 +206,13 @@
       },
       "config": {
         "platforms": [
-          "github",
           "linkedin",
           "instagram",
-          "gmail"
-        ]
+          "gmail",
+          "github"
+        ],
+        "renderMode": "multi",
+        "label_linkedin": ""
       },
       "locked": false,
       "visible": true,
@@ -257,7 +259,13 @@
     "borderRadius": 0,
     "padding": 24,
     "themeMode": "dark",
-    "templateStyle": "codeweb"
+    "templateStyle": "codeweb",
+    "transparentBackground": false
   },
-  "templateId": "codeweb"
+  "templateId": "codeweb",
+  "profileSlug": "default",
+  "metadata": {
+    "revision": "rev_1798434935410_ar0wo",
+    "updatedAt": "2026-12-28T05:15:37.729Z"
+  }
 }
