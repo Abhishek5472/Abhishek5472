@@ -1,5 +1,20 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhishek5472/abhishek5472/gitascii/profiles/default/dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abhishek5472/abhishek5472/gitascii/profiles/default/light.svg">
-  <img alt="GitAscii Profile" src="https://raw.githubusercontent.com/abhishek5472/abhishek5472/gitascii/profiles/default/dark.svg" width="100%">
-</picture>
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Abhishek5472/Abhishek5472/main/gitascii/profiles/default/dark.svg" width="100%" alt="Abhishek Kulkarni - GitHub Profile"/>
+
+<br/>
+
+<a href="https://github.com/Abhishek5472">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/abhishek-kulkarni-888550329/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://www.instagram.com/abhishek_kulkarni24/">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+<a href="mailto:kulkarniabhishek24j@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div>
